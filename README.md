@@ -12,11 +12,11 @@
 <p align="center">
   <a href="https://blog.aceapi.online"><img alt="Blog AE.BLOG" src="https://img.shields.io/badge/Blog-AE.BLOG-2563EB?style=flat-square&amp;labelColor=1F2937&amp;logo=rss&amp;logoColor=white" /></a>
   <a href="https://blog.aceapi.online/projects"><img alt="Downloads Projects" src="https://img.shields.io/badge/Downloads-Projects-0F766E?style=flat-square&amp;labelColor=1F2937&amp;logo=readme&amp;logoColor=white" /></a>
-  <a href="https://github.com/Antelope-E/FolioKey"><img alt="Featured FolioKey" src="https://img.shields.io/badge/Featured-FolioKey-6D28D9?style=flat-square&amp;labelColor=1F2937&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="#featured-projects"><img alt="Open Source 2 Projects" src="https://img.shields.io/badge/Open%20Source-2%20Projects-6D28D9?style=flat-square&amp;labelColor=1F2937&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
 <p align="center">
-  Independent developer building local-first, privacy-focused cross-platform tools.
+  Lightweight, security-minded software — minimal permissions, clean interfaces, no bloat.
 </p>
 
 ---
@@ -24,14 +24,15 @@
 ### Focus & Stack
 
 - **Core stack:** `Rust` · `Tauri` · `Python` · `Kotlin (Jetpack Compose)` · `TypeScript`
-- **Focus:** local-first software, end-to-end encrypted sync, self-hosted infrastructure, Cloudflare edge tooling
+- **Focus:** lightweight native apps, privacy & security, end-to-end encrypted sync, self-hosted infrastructure, Cloudflare edge tooling
 - **Location:** Independent · Zhejiang
 
 ### Featured Projects
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **FolioKey** | 2FA authenticator for Windows and Android with encrypted LAN sync and Aegis compatibility. | Rust · Tauri · Jetpack Compose | [Repo](https://github.com/Antelope-E/FolioKey) · [Downloads](https://blog.aceapi.online/projects/foliokey) |
+| **FolioKey** | 2FA authenticator for Windows and Android with encrypted LAN sync and Aegis compatibility. | Rust · Tauri · Compose | [Repo](https://github.com/Antelope-E/FolioKey) · [Downloads](https://blog.aceapi.online/projects/foliokey) |
+| **FrostEmber Recorder** | Lightweight Android screen recorder with OpenGL ES watermarks, H.264/HEVC/AV1 encoding, and no internet permission. | Kotlin · Compose · OpenGL ES | [Repo](https://github.com/Antelope-E/FrostEmber-Recorder) · [Downloads](https://blog.aceapi.online/projects/frostember-recorder) |
 
 ### Writing & Releases
 
