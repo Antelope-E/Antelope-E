@@ -1,0 +1,8 @@
+AE头像.jpg
+raw/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.env
+.env.*

@@ -1,16 +1,39 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="ChosenLin (Antelope-E)" src="./assets/banner-light.svg" width="100%" />
+</picture>
 
-<!--
-**Antelope-E/Antelope-E** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./assets/avatar.png" alt="AE" width="44" height="44" align="absmiddle" />
+  &nbsp;&nbsp;<strong>ChosenLin</strong>&nbsp;·&nbsp;<code>@Antelope-E</code>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://blog.aceapi.online"><img alt="Blog AE.BLOG" src="https://img.shields.io/badge/Blog-AE.BLOG-141413?style=flat-square&amp;labelColor=52525b" /></a>
+  <a href="https://blog.aceapi.online/projects"><img alt="Downloads Projects" src="https://img.shields.io/badge/Downloads-Projects-141413?style=flat-square&amp;labelColor=52525b" /></a>
+  <a href="https://github.com/Antelope-E/FolioKey"><img alt="Featured FolioKey" src="https://img.shields.io/badge/Featured-FolioKey-141413?style=flat-square&amp;labelColor=52525b" /></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Independent developer building local-first, privacy-focused cross-platform tools.
+</p>
+
+---
+
+### Focus & Stack
+
+- **Core stack:** `Rust` · `Tauri` · `Python` · `Kotlin (Jetpack Compose)` · `TypeScript`
+- **Focus:** local-first software, end-to-end encrypted sync, self-hosted infrastructure, Cloudflare edge tooling
+- **Location:** Independent · Zhejiang
+
+### Featured Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **FolioKey** | Offline-first, Aegis-compatible cross-platform 2FA authenticator for Windows &amp; Android with E2EE LAN sync | Rust · Tauri · Jetpack Compose | [Repo](https://github.com/Antelope-E/FolioKey) · [Downloads](https://blog.aceapi.online/projects/foliokey) |
+
+### Writing & Releases
+
+- **[blog.aceapi.online](https://blog.aceapi.online)** — Engineering notes and daily briefings.
+- **[blog.aceapi.online/projects](https://blog.aceapi.online/projects)** — Latest `.exe` and `.apk` direct downloads with SHA-256 verification checksums.
