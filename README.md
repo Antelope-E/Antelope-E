@@ -31,7 +31,7 @@
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **FolioKey** | Local-first 2FA authenticator for Windows and Android with encrypted LAN sync and Aegis compatibility. | Rust · Tauri · Jetpack Compose | [Repo](https://github.com/Antelope-E/FolioKey) · [Downloads](https://blog.aceapi.online/projects/foliokey) |
+| **FolioKey** | 2FA authenticator for Windows and Android with encrypted LAN sync and Aegis compatibility. | Rust · Tauri · Jetpack Compose | [Repo](https://github.com/Antelope-E/FolioKey) · [Downloads](https://blog.aceapi.online/projects/foliokey) |
 
 ### Writing & Releases
 
