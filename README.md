@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://blog.aceapi.online"><img alt="Blog AE.BLOG" src="https://img.shields.io/badge/Blog-AE.BLOG-141413?style=flat-square&amp;labelColor=52525b" /></a>
-  <a href="https://blog.aceapi.online/projects"><img alt="Downloads Projects" src="https://img.shields.io/badge/Downloads-Projects-141413?style=flat-square&amp;labelColor=52525b" /></a>
-  <a href="https://github.com/Antelope-E/FolioKey"><img alt="Featured FolioKey" src="https://img.shields.io/badge/Featured-FolioKey-141413?style=flat-square&amp;labelColor=52525b" /></a>
+  <a href="https://blog.aceapi.online"><img alt="Blog AE.BLOG" src="https://img.shields.io/badge/Blog-AE.BLOG-2563EB?style=flat-square&amp;labelColor=1F2937&amp;logo=rss&amp;logoColor=white" /></a>
+  <a href="https://blog.aceapi.online/projects"><img alt="Downloads Projects" src="https://img.shields.io/badge/Downloads-Projects-0F766E?style=flat-square&amp;labelColor=1F2937&amp;logo=readme&amp;logoColor=white" /></a>
+  <a href="https://github.com/Antelope-E/FolioKey"><img alt="Featured FolioKey" src="https://img.shields.io/badge/Featured-FolioKey-6D28D9?style=flat-square&amp;labelColor=1F2937&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
 <p align="center">
